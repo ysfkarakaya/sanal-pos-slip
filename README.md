@@ -2,7 +2,9 @@
 
 Ödeme onaylanınca slibi, fiziksel POS cihazındaki gibi sesiyle birlikte kartın üstünden basan 3 boyutlu ödeme ekranı.
 
-<img src="docs/onizleme.gif" width="240" alt="Kart bilgileri giriliyor, ödeme onaylanıyor ve slip kartın üstünden çıkıyor">
+<a href="docs/tanitim.mp4"><img src="docs/onizleme.gif" width="240" alt="Kart bilgileri giriliyor, ödeme onaylanıyor ve slip kartın üstünden çıkıyor"></a>
+
+**[▶ Sesli videoyu izle](docs/tanitim.mp4)** (22 saniye, MP4). Önizlemeye tıklayınca da açılır.
 
 > **Bu bir arayüz çalışmasıdır.** Gerçek ödeme almaz, hiçbir yere veri göndermez. Gerçek kart bilgisi girmeyin. Marka, mağaza ve slip bilgileri örnektir.
 
